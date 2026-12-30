@@ -1,0 +1,28 @@
+
+Week 11 – Pointers and Call by Reference
+
+In Week 11, I learned about pointers in C programming, including the difference between normal variables and pointer variables. I explored pointer arithmetic, call by reference, and passing variables to functions using pointers.
+
+Programs Practiced
+
+1. Swapping Two Numbers – Swapping two numbers using call by reference.
+2. Dangling Pointer – Demonstrating the dangling pointer problem using a C program.
+3. String Copy Using Pointers – Copying one string into another using pointers.
+4. Character Counting Using Pointers – Finding the number of lowercase letters, uppercase letters, digits, and other characters using pointers.
+
+Concepts Covered
+
+- Introduction to pointers
+- Normal variables and pointer variables
+- Address operator ("&")
+- Dereference operator ("*")
+- Pointer arithmetic
+- Call by reference
+- Dangling pointers
+- Passing pointers to functions
+
+Learning Outcome
+
+Through these programs, I improved my understanding of pointers, memory addresses, and accessing values through pointers. I also learned how pointers can be used to modify variables and perform operations on strings.
+
+Practice Progress: Week 11 Completed ✅
