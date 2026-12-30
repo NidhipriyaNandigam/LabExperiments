@@ -1,0 +1,27 @@
+
+Week 10 – 2D Arrays, Matrix Operations and Bubble Sort
+
+In Week 10, I learned about 2-D arrays, matrix operations, and sorting techniques in C programming. I also explored character arrays and strings, including the use of the null character.
+
+Programs Practiced
+
+1. Matrix Addition – Adding two matrices using 2-D arrays.
+2. Matrix Multiplication – Multiplying two matrices.
+3. Matrix Transpose – Writing a C function to find the transpose of a matrix.
+4. Bubble Sort – Sorting array elements in ascending or descending order using the bubble sort technique.
+
+Concepts Covered
+
+- 2-D arrays
+- Matrix operations
+- Matrix addition and multiplication
+- Matrix transpose
+- Character arrays and strings
+- Null character ("\0")
+- Bubble sort algorithm
+
+Learning Outcome
+
+Through these programs, I improved my understanding of 2-D arrays, matrix manipulation, and sorting techniques. I also explored the basics of strings and character arrays in C programming.
+
+Practice Progress: Week 10 Completed ✅
