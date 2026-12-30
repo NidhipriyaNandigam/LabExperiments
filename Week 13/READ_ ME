@@ -1,1 +1,28 @@
+Week 13 – Pointers and Dynamic Memory Allocation
 
+In Week 13, I learned about pointers, structures, and dynamic memory allocation in C programming. I explored how to allocate, resize, and deallocate memory dynamically using different memory management functions.
+
+Programs Practiced
+
+1. Sum of Array Elements Using malloc() – Finding the sum of a 1-D array using dynamic memory allocation.
+2. Student Data Using calloc() – Entering student data using "calloc()" and displaying the failed students list.
+3. Command-Line Arguments – Reading student names and marks from the command line and displaying student details along with the total.
+4. Memory Reallocation Using realloc() – Implementing dynamic memory reallocation using "realloc()".
+
+Concepts Covered
+
+- Pointers and structures
+- Memory dereferencing
+- Dynamic memory allocation
+- "malloc()"
+- "calloc()"
+- "realloc()"
+- "free()"
+- Command-line arguments
+- Memory management
+
+Learning Outcome
+
+Through these programs, I improved my understanding of dynamic memory allocation and pointer operations. I learned how to allocate memory, resize allocated memory, and manage memory efficiently in C programming.
+
+Practice Progress: Week 13 Completed ✅
