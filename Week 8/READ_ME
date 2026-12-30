@@ -1,0 +1,25 @@
+Week 8 – Recursion
+
+In Week 8, I learned about recursion in C programming and how recursive functions work by calling themselves to solve problems. I practiced implementing recursive solutions for different mathematical and programming problems.
+
+Programs Practiced
+
+1. Fibonacci Series Using Recursion – Generating the Fibonacci series using a recursive function.
+2. LCM of Two Numbers – Finding the Least Common Multiple (LCM) of two numbers using recursion.
+3. Factorial Using Recursion – Calculating the factorial of a number using a recursive function.
+4. Sum of a Series – Finding the sum of a series using a recursive function.
+
+Concepts Covered
+
+- Introduction to recursion
+- Recursive functions
+- Recursive function calls
+- Base condition
+- Recursive condition
+- Function execution and return values
+
+Learning Outcome
+
+Through these programs, I understood how recursive functions work, how a function calls itself, and how to solve problems by breaking them into smaller subproblems.
+
+Practice Progress: Week 8 Completed ✅
