@@ -1,0 +1,30 @@
+Week 12 – String Manipulations
+
+In Week 12, I learned about strings in C programming and different string manipulation operations. I explored character arrays, null characters, and the use of standard string handling functions as well as implementing string operations without built-in functions.
+
+Programs Practiced
+
+1. String Length – Finding the length of a string without using a built-in function.
+2. String Copy – Copying one string into another using the standard string handling function.
+3. String Concatenation Using Built-in Function – Joining two strings using a standard string handling function.
+4. String Comparison – Comparing two strings using a standard string handling function.
+5. String Concatenation Without Built-in Function – Joining two strings without using built-in functions.
+6. String Reversal – Reversing a string using built-in and without built-in string functions.
+
+Concepts Covered
+
+- Character arrays
+- Strings in C
+- Null character ("\0")
+- String length
+- String copying
+- String concatenation
+- String comparison
+- String reversal
+- Standard string handling functions
+
+Learning Outcome
+
+Through these programs, I improved my understanding of strings and character arrays. I also learned how to perform different string operations using built-in functions and manual logic.
+
+Practice Progress: Week 12 Completed ✅
