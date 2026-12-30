@@ -1,1 +1,27 @@
+Week 9 – 1D Arrays and Linear Search
 
+In Week 9, I learned about 1-D arrays in C programming, including how to declare, initialize, and access array elements. I practiced different array manipulation techniques and implemented linear search to find elements in an array.
+
+Programs Practiced
+
+1. Minimum and Maximum in an Array – Finding the smallest and largest elements in a 1-D integer array.
+2. Linear Search – Searching for a given element in a 1-D array.
+3. Reverse an Array – Reversing the elements of a 1-D integer array.
+4. 2's Complement – Finding the 2's complement of a given binary number.
+5. Remove Duplicate Elements – Eliminating duplicate elements from an array.
+
+Concepts Covered
+
+- 1-D arrays
+- Array declaration and initialization
+- Accessing array elements
+- Array manipulation
+- Linear search
+- Finding minimum and maximum values
+- Reversing an array
+
+Learning Outcome
+
+Through these programs, I improved my understanding of arrays, element manipulation, and searching techniques. I also developed my problem-solving skills by working with different array operations.
+
+Practice Progress: Week 9 Completed ✅
