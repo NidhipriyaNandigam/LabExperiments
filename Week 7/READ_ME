@@ -1,1 +1,27 @@
+Week 7 – Functions and Call by Value
 
+In Week 7, I learned about functions in C programming, including function declaration, function calling, call by value, and scope and extent of variables. I practiced writing user-defined functions to solve different programming problems.
+
+Programs Practiced
+
+1. NCR Calculation – Writing a C function to calculate the NCR value.
+2. Factorial Using Functions – Calculating the factorial of a number using a user-defined function.
+3. Preprocessor Directives – Using "#define", "#include", and macros to calculate the area of a circle and perimeter of a rectangle.
+4. Menu-Driven Calculator – Creating a calculator using user-defined functions for addition, subtraction, multiplication, and division.
+5. Maximum and Minimum – Finding the maximum and minimum of three numbers using a function with arguments and a return value.
+
+Concepts Covered
+
+- Functions in C
+- Function declaration and definition
+- Function calling
+- Call by value
+- Scope and extent of variables
+- Arguments and return values
+- Preprocessor directives and macros
+
+Learning Outcome
+
+Through these programs, I improved my understanding of functions, code reusability, and modular programming. I also learned how to divide a program into smaller functions to make it easier to understand and maintain.
+
+Practice Progress: Week 7 Completed ✅
