@@ -1,1 +1,25 @@
+Week 6 – Loops (While and For Loops)
 
+In Week 6, I learned about loops in C programming, focusing on "while" and "for" loops. I practiced using loops to repeat a set of instructions and solve different programming problems.
+
+Programs Practiced
+
+1. Factorial of a Given Number – Calculating the factorial of a number using loops.
+2. Prime Number Checking – Checking whether a given number is prime or not.
+3. Palindrome Number – Checking whether a given number is a palindrome.
+4. Number Pyramid Pattern – Constructing a pyramid pattern using numbers and loops.
+
+Concepts Covered
+
+- "while" loop
+- "for" loop
+- Loop control and iteration
+- Conditional statements inside loops
+- Nested loops
+- Pattern printing
+
+Learning Outcome
+
+Through these programs, I improved my understanding of loops, logical thinking, and problem-solving skills. I also learned how to use nested loops to create number patterns.
+
+Practice Progress: Week 6 Completed ✅
