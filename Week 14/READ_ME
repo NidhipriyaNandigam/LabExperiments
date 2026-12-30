@@ -1,1 +1,27 @@
+Week 14 – Structures and Unions
 
+In Week 14, I learned about structures and unions in C programming. I explored how to group different data types into a single structure and how unions share memory among their members.
+
+Programs Practiced
+
+1. Student Marks Using Structures – Finding the total and average marks of n students in 5 subjects using structures.
+2. Structure Copying – Copying one structure variable to another structure variable of the same type.
+3. Book Details Using Structures – Defining a Book structure with Book ID, Title, Author, and Price, and displaying the book details.
+4. Union Implementation – Declaring a union containing an integer, character, and float, reading values into each member one at a time, and observing the output.
+
+Concepts Covered
+
+- Structures in C
+- Structure declaration and initialization
+- Structure variables
+- Copying structures
+- Nested structures
+- Unions in C
+- Memory sharing in unions
+- Differences between structures and unions
+
+Learning Outcome
+
+Through these programs, I improved my understanding of structures and unions. I learned how to organize related data using structures and understood how memory is shared among union members.
+
+Practice Progress: Week 14 Completed ✅
