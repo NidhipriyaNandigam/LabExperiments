@@ -1,1 +1,31 @@
 
+Week 15 – File Handling
+
+In Week 15, I learned about file handling in C programming and different file input/output operations. I explored how to create, read, write, and manipulate text and binary files using file handling functions.
+
+Programs Practiced
+
+1. Text File Operations – Writing and reading text into a file.
+2. Binary File Operations – Writing and reading data into a binary file using "fread()" and "fwrite()".
+3. File Copying – Copying the contents of one file into another file.
+4. Merging Files – Merging two files into a third file using command-line arguments.
+5. Counting File Contents – Finding the number of lines, words, and characters in a file.
+6. Printing Last N Characters – Writing a C program to print the last n characters of a given file.
+
+Concepts Covered
+
+- Introduction to file handling
+- File input/output operations
+- Text files and binary files
+- File opening and closing
+- Reading and writing files
+- "fread()" and "fwrite()"
+- File copying and merging
+- Command-line arguments
+- Counting lines, words, and characters
+
+Learning Outcome
+
+Through these programs, I improved my understanding of file handling and file input/output operations. I learned how to store, retrieve, and manipulate data using text and binary files in C programming.
+
+Practice Progress: Week 15 Completed ✅
